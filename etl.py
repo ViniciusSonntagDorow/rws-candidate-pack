@@ -389,7 +389,7 @@ def check_invoice(vendor_id, entries, invoices, month, tables) -> tuple[str, str
 def build_report(
     sources: dict[str, pd.DataFrame], month: str = DEFAULT_MONTH
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Return (report, exceptions) for one month. README.md describes the columns."""
+    """Return (report, exceptions) for one month. README_ORIGINAL.md describes the columns."""
     tables = transform(sources)
     all_entries = in_month(price_work(tables), month)
     all_invoices = in_month(tables["invoices"], month)
